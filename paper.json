@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "abstract": "In families of finite-support laws, we obtain the sharp order of projection loss for almost every parameter. The least support size for unbounded loss is five in the plane and 2d + 2 in higher dimensions. Under amplification, the normalized quadratic displacement has Gaussian subsequential limits.",
   "scope": "The typicality statement concerns parameters and exceptional subsequences of sample sizes. The proof uses the companion projection estimate and exponential mixing.",
   "keywords": [
@@ -31,17 +31,17 @@
   "pages": 14,
   "pdf": {
     "path": "Typical-Projections.pdf",
-    "sha256": "e3109ba5c8626139fa41ffe6219182a80bf525c4c99a296b1e162e2960bab4a0",
-    "bytes": 447107
+    "sha256": "e333b7885d7101aa56729dd94cf8c37932c6a6a3a5ce050228ca40e633f20470",
+    "bytes": 446227
   },
   "tex": {
     "path": "Typical-Projections.tex",
-    "sha256": "a7187b0692811555f77c60be13c99165a52d33ca6bb2da50b0d5c7e07e2a9dcb",
-    "bytes": 50571
+    "sha256": "fbb2515d91d58c06b927a2a7749a75bc0f031eac59d2bc3fb17477a7bad3278f",
+    "bytes": 50642
   },
-  "pdf_url": "https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.0/Typical-Projections.pdf",
-  "tex_url": "https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.0/Typical-Projections.tex",
-  "source_directory": "https://github.com/Kohze/typical-projection-loss/tree/v1.0.0",
+  "pdf_url": "https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.1/Typical-Projections.pdf",
+  "tex_url": "https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.1/Typical-Projections.tex",
+  "source_directory": "https://github.com/Kohze/typical-projection-loss/tree/v1.0.1",
   "computations": [
     {
       "program": "verify.py",
@@ -49,14 +49,17 @@
     }
   ],
   "earlier_edition": {
-    "url": "https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-audit-2026-12-21",
-    "pdf_sha256": "3eb53fc02abfa28f0c8fa30dfc7cf8604956e967b79c2d34dc121f5b03a9b70d",
-    "tex_sha256": "79217a300c9c8e2dd9e45a993ab09b39b9291e17411a922e1b392159da4f6e57",
-    "pdf_title": "Typical projection loss and Gaussian transport displacements"
+    "url": "https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.0",
+    "pdf_sha256": "e3109ba5c8626139fa41ffe6219182a80bf525c4c99a296b1e162e2960bab4a0",
+    "tex_sha256": "a7187b0692811555f77c60be13c99165a52d33ca6bb2da50b0d5c7e07e2a9dcb",
+    "commit": "737586e830ff079d7667c72402f94c0f6e0b9c99"
   },
   "proof_project": "lean",
   "citation": "Typical-Projections.bib",
-  "release": "https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.0",
-  "version": "v1.0.0",
-  "collection": "https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-papers-2026-12-21"
+  "release": "https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.1",
+  "version": "v1.0.1",
+  "status": "published",
+  "resource_type": "report",
+  "zenodo": "https://zenodo.org/records/25504871",
+  "revision_note": "Published research report. The publication details, citations and archival links have been updated. The mathematical results are unchanged."
 }

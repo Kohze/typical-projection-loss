@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Please cite the research preprint using the authors and title below.
+message: Please cite this published research report using the preferred citation below.
 title: Typical projection loss and Gaussian limits of optimal transport displacements
 authors:
 - given-names: Robin
@@ -9,10 +9,10 @@ authors:
 - given-names: Samuel
   family-names: Schmidt
   affiliation: Vaionex Corporation and Cornell University
-version: 1.0.0
-date-released: '2026-12-21'
+version: 1.0.1
+date-released: '2026-12-22'
 repository-code: https://github.com/Kohze/typical-projection-loss
-url: https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.0
+url: https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.1
 abstract: In families of finite-support laws, we obtain the sharp order of projection loss for almost every parameter. The least support size for unbounded loss is five in the plane and 2d + 2 in higher dimensions. Under amplification, the normalized quadratic displacement has Gaussian subsequential limits.
 keywords:
 - projections
@@ -20,7 +20,7 @@ keywords:
 - lattice dynamics
 - central limit theorem
 preferred-citation:
-  type: unpublished
+  type: report
   title: Typical projection loss and Gaussian limits of optimal transport displacements
   authors:
   - given-names: Robin
@@ -32,5 +32,5 @@ preferred-citation:
     affiliation: Vaionex Corporation and Cornell University
   year: 2026
   month: 12
-  url: https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.0/Typical-Projections.pdf
-  notes: Research preprint, standard LaTeX edition.
+  url: https://github.com/Kohze/typical-projection-loss/releases/download/v1.0.1/Typical-Projections.pdf
+  notes: Research report published by the authors on 22 December 2026. Version 1.0.1.

@@ -9,7 +9,7 @@
 \hypersetup{
     pdftitle={Typical projection loss and Gaussian limits of optimal transport displacements},
     pdfauthor={Robin Gounder and Samuel Schmidt},
-    pdfsubject={Research preprint, 21 December 2026},
+    pdfsubject={Published research report, 22 December 2026},
     pdfkeywords={projections, optimal couplings, lattice dynamics, central limit theorem}
 }
 \allowdisplaybreaks[2]
@@ -44,7 +44,7 @@
 {\small\textsuperscript{1}Vaionex Corporation}\\[2pt]
 {\small\textsuperscript{2}Cornell University}\\[2pt]
 {\small\textit{Correspondence}\quad\href{mailto:robin@vaionex.com}{robin@vaionex.com}}}
-\date{21 December 2026}
+\date{\small Published research report\quad 22 December 2026}
 \begin{document}
 \maketitle
 
@@ -71,7 +71,7 @@ we have for each fixed $1\le p<\infty$
 \]
 Under a quadratic optimal coupling the joint limit of $(Z,(S_n-Z)/a_n)$ is $(Z,\sigma e G)$ with $G$ a standard normal independent of $Z$. In particular projecting that coupling onto $e$ costs much more than optimizing on that line.
 
-\para{Status.} Research draft for independent review. The work uses the finite-support estimates in [1] and the classical exponential mixing theorem [2]. The sample sizes used in the proof are very large. Almost every parameter does not mean almost every sample size. All probability statements about couplings below concern their laws.
+\para{Status.} Published research report. Independent review is pending. The work uses the finite-support estimates in [1] and the classical exponential mixing theorem [2]. The sample sizes used in the proof are very large. Almost every parameter does not mean almost every sample size. All probability statements about couplings below concern their laws.
 
 \section{The statements}\label{section:1}
 Write $\Logstar n$ for the least number of natural logarithms reducing $n$ to at most one. Let $Z$ be standard Gaussian in fixed dimension $d$, with density $g$. Use Euclidean Wasserstein distances, and let
@@ -422,13 +422,13 @@ Minimum support size & Section 13 gives the obstruction. The attaining laws requ
 The Lean file \texttt{Pentagon} checks injectivity of the derivative in its Fourier coordinates, and Appendix A identifies the verified support obstruction. The supporting script checks the derivative at the regular pentagon, solves for the nearby probabilities of a perturbed configuration and verifies the graph factorization. It also checks the moment-count mechanism in a small set of separated integer waves. The numerical conditioning of the local inverse and covariance is reported separately from the exact algebra. No claim is made to simulate the asymptotic hitting times in the proof.
 
 \section*{Acknowledgements and verification}
-OpenAI tools assisted with mathematical development, computation and preparation of the manuscript. The manuscript is a research draft. The arguments and any claims of priority await independent review.
+OpenAI tools assisted with mathematical development, computation and preparation of the manuscript. This is a published research report. The arguments and any claims of priority await independent review.
 
 \noindent An \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-audit-2026-12-21}{earlier edition} was archived on 21 December 2026. The \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/tag/transport-papers-2026-12-21}{archived edition} includes the PDF, the \LaTeX{} source and the accompanying files.
 
 \section*{References}
 {\small
-\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[1]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-audit-2026-12-21/Projection-Loss.pdf}{Projection loss in the finite-support central limit theorem}. Research draft, 21 December 2026. Sections 2--10.\par
+\par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[1]}R. Gounder and S. Schmidt. \href{https://github.com/Kohze/mathematics-manuscripts-2026-12-20/releases/download/transport-audit-2026-12-21/Projection-Loss.pdf}{Projection loss in the finite-support central limit theorem}. Research manuscript, 21 December 2026. Sections 2--10.\par
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[2]}D. Y. Kleinbock and G. A. Margulis. \href{https://arxiv.org/pdf/math/9812088}{Logarithm laws for flows on homogeneous spaces}. Inventiones Mathematicae 138 (1999), 451--494. Corollary 3.5 in the linked version.\par
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[3]}D. Y. Kleinbock and G. A. Margulis. \href{https://doi.org/10.1007/s00222-017-0751-3}{Erratum to Logarithm laws for flows on homogeneous spaces}.\par
 \par\smallskip\noindent\hangindent=2em\hangafter=1\makebox[2em][l]{[4]}D. Dolgopyat and K. Fernando. \href{https://arxiv.org/abs/2303.10235}{An error term in the central limit theorem for sums of discrete random variables}.\par
